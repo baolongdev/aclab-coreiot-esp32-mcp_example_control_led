@@ -5,7 +5,7 @@ DeviceController dev;
 void setup() {
     Serial.begin(115200);
 
-    WiFi.begin("DTDD_Minh Phat", "minh098098");
+    WiFi.begin("convey", "convey12");
     while (WiFi.status() != WL_CONNECTED) {
         Serial.print(".");
         delay(300);
